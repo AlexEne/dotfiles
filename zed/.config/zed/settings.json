@@ -138,6 +138,7 @@
   "relative_line_numbers": "disabled",
   "inlay_hints": {
     "enabled": true,
+    "show_value_hints": false,
     "show_type_hints": false,
     "show_parameter_hints": false,
     "show_other_hints": false,

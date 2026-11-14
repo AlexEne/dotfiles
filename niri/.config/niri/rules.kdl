@@ -100,12 +100,27 @@ window-rule {
     default-window-height { fixed 600; }
 }
 
+// Settings popup: always float (Steam sizes it itself)
+window-rule {
+    match app-id="steam" title="^Steam Settings$"
+    open-floating true
+}
+
 // === Background blur (niri 26.04+, params in layout.kdl's blur {} block) ===
 window-rule {
     match app-id=r#"^com\.mitchellh\.ghostty$"#
 }
 window-rule {
     match app-id=r#"^dev\.zed\.Zed$"#
+}
+
+// === FMOD Studio ===
+// Startup project browser (New Project / Open Project modal) floats.
+// Same app-id as the main editor, so match the title: the dialog is
+// "FMOD Studio <version>" — trailing space keeps it version-agnostic.
+window-rule {
+    match app-id="fmodstudio" title=r#"^FMOD Studio "#
+    open-floating true
 }
 
 // === Noctalia settings window floats (per Noctalia docs) ===
