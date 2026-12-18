@@ -267,6 +267,10 @@
     },
   },
   "languages": {
+    "GLSL": {
+      "tab_size": 4,
+      "hard_tabs": false,
+    },
     "Python": {
       "language_servers": ["!pylsp", "pyright"],
     },
