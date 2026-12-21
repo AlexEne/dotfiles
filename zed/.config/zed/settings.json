@@ -52,7 +52,7 @@
   },
   "agent": {
     "threads_sidebar": {
-      "position": "right"
+      "position": "right",
     },
     "button": false,
     "dock": "right",
@@ -176,7 +176,7 @@
     },
   },
   "theme_overrides": {
-      "Kanagawa Wave - No Italics": {
+    "Kanagawa Wave - No Italics": {
       "search.match_background": "#2D4F67",
       "editor.gutter.background": "#2A2A37",
       "editor.active_line.background": "#363646",
@@ -230,7 +230,7 @@
         "variable.special": { "color": "#E46876" },
         "variant": { "color": "#FFA066" },
       },
-    },    
+    },
     "Duskfox - opaque": {
       "title_bar.inactive_background": "#191726FF",
       "syntax": {
@@ -268,8 +268,7 @@
   },
   "languages": {
     "GLSL": {
-      "tab_size": 4,
-      "hard_tabs": false,
+      "language_servers": ["shader-language-server", "!glsl_analyzer"],
     },
     "Python": {
       "language_servers": ["!pylsp", "pyright"],
